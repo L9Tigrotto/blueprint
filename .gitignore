@@ -1,0 +1,44 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Private notes & local index
+docs/notes/
+graphify-out/
+
+# Spec outputs (see AGENTS.md: PDFs committed by default; uncomment to ignore PDFs)
+#specifications/**/*.pdf
+specifications/04-diagrams/exports/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+
+# Editors / IDEs
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+*.swp
+*.swo
+~$*
+
+# Generic temp
+*.log
+*.tmp
+*.bak
+
+# Stack-specific ignores below

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<!-- blueprint icon: three stacked isometric blueprint layers with an architectural plan grid and registration marks. Source of icon.png and icon@2x.png -->
+<defs><clipPath id="disc"><circle cx="256" cy="256" r="222"/></clipPath></defs>
+<circle cx="256" cy="256" r="246" fill="#141218"/>
+<circle cx="256" cy="256" r="222" fill="#163E7A"/>
+<g clip-path="url(#disc)" stroke="#23549E" stroke-width="3">
+<line x1="64" y1="34" x2="64" y2="478"/><line x1="112" y1="34" x2="112" y2="478"/><line x1="160" y1="34" x2="160" y2="478"/><line x1="208" y1="34" x2="208" y2="478"/><line x1="256" y1="34" x2="256" y2="478"/><line x1="304" y1="34" x2="304" y2="478"/><line x1="352" y1="34" x2="352" y2="478"/><line x1="400" y1="34" x2="400" y2="478"/><line x1="448" y1="34" x2="448" y2="478"/>
+<line x1="34" y1="64" x2="478" y2="64"/><line x1="34" y1="112" x2="478" y2="112"/><line x1="34" y1="160" x2="478" y2="160"/><line x1="34" y1="208" x2="478" y2="208"/><line x1="34" y1="256" x2="478" y2="256"/><line x1="34" y1="304" x2="478" y2="304"/><line x1="34" y1="352" x2="478" y2="352"/><line x1="34" y1="400" x2="478" y2="400"/><line x1="34" y1="448" x2="478" y2="448"/>
+</g>
+<g fill="none" stroke="#89DCEB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="116,144 116,116 144,116"/>
+<polyline points="368,116 396,116 396,144"/>
+<polyline points="116,368 116,396 144,396"/>
+<polyline points="368,396 396,396 396,368"/>
+</g>
+<g stroke="#141218" stroke-width="9" stroke-linejoin="round">
+<polygon points="256,238 394,314 256,390 118,314" fill="#3578E5"/>
+<polygon points="256,180 394,256 256,332 118,256" fill="#89B4FA"/>
+<polygon points="256,122 394,198 256,274 118,198" fill="#F0F6FF"/>
+</g>
+<polygon points="256,146 350,198 303,224 209,172" fill="#89DCEB" fill-opacity="0.45"/>
+<g fill="none" stroke="#1B52A4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="256,146 350,198 256,250 162,198"/>
+<line x1="209" y1="172" x2="303" y2="224"/>
+<line x1="256" y1="198" x2="209" y2="224"/>
+</g>
+</svg>

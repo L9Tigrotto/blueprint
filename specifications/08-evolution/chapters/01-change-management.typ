@@ -6,12 +6,15 @@
 // Standard: ISO/IEC/IEEE 14764:2022 (maintenance).
 
 == Change Request Process
-// How a change is proposed, logged, assessed, and approved or rejected.
-#todo[Define the change-request workflow.]
+// Each non-trivial change gets a spec in specifications/changes/, following the
+// change loop in AGENTS.md. Define only what that loop leaves open: who can
+// request a change, where requests arrive, and how they are logged or rejected.
+#todo[Define how change requests arrive and are logged; the per-change workflow is the change loop in AGENTS.md.]
 
 == Impact Analysis
-// Assess scope, risk, and what is affected: 02-requirements, 03-design, 06-quality.
-#todo[Describe how impact is assessed and traced across stages.]
+// Per-change impact is recorded in each change spec. State here which stage specs
+// (02-requirements, 03-design, 06-quality) to review for each type of change.
+#todo[State which stage specs to review for each type of change.]
 
 == Approval and Control
 // Who decides (change control), and how competing changes are prioritised.

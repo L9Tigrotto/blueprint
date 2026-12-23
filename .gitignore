@@ -7,8 +7,9 @@
 docs/notes/
 graphify-out/
 
-# Spec outputs (see AGENTS.md: PDFs committed by default; uncomment to ignore PDFs)
+# Spec outputs (see AGENTS.md: stage PDFs committed by default; uncomment to ignore all PDFs)
 #specifications/**/*.pdf
+specifications/changes/*.pdf
 specifications/04-diagrams/exports/
 
 # OS

@@ -6,6 +6,7 @@ A project template for writing specifications before code. It ships Typst specif
 
 - `AGENTS.md` holds the workflow, rules, and live execution checklist; `CLAUDE.md` is one line (`@AGENTS.md`) so Claude Code reads the same file.
 - Lowercase `kebab-case` folders under `specifications/` hold Typst (`.typ`) chapters and optional PlantUML (`.puml`) diagrams that compile to stage PDFs and SVGs.
+- `specifications/changes/change-template.typ` is a short spec for one change (feature, fix, refactor, or migration) to software that already exists. Every tier includes it.
 - Four starter branches (`full`, `app`, `headless`, `micro`) are auto-generated as single-commit orphan branches with no template history and no template `LICENSE`.
 - Optional two-layer memory pairs an external Second Brain card with a repo-local `graphify` graph (see [Second Brain and graphify](#second-brain-and-graphify)).
 
@@ -82,7 +83,7 @@ foreach ($file in @('.gitignore', '.gitattributes', '.graphifyignore', 'AGENTS.m
 Remove-Item -Recurse -Force $tmp
 ```
 
-If `.gitignore` already exists, add `docs/notes/`, `graphify-out/`, and `specifications/04-diagrams/exports/` before committing so local notes stay untracked. Copying `.gitattributes` into an existing repo adds `* text=auto`, which can show line-ending diffs on existing CRLF files; check `git diff` before committing. Merge `AGENTS.md`, `CLAUDE.md`, or `.gitattributes` by hand if they already exist.
+If `.gitignore` already exists, add `docs/notes/`, `graphify-out/`, `specifications/changes/*.pdf`, and `specifications/04-diagrams/exports/` before committing so local notes and build outputs stay untracked. Copying `.gitattributes` into an existing repo adds `* text=auto`, which can show line-ending diffs on existing CRLF files; check `git diff` before committing. Merge `AGENTS.md`, `CLAUDE.md`, or `.gitattributes` by hand if they already exist.
 
 ### Next step
 

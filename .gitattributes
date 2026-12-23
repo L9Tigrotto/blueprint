@@ -1,0 +1,34 @@
+# Line-ending policy. Without this file the working-tree endings depend on each
+# clone's core.autocrlf, so the same file can arrive LF here and CRLF elsewhere.
+# Everything is stored LF in the repo; the rules below fix what lands on disk.
+
+# Default: detect text, store LF, check out native.
+* text=auto
+
+# Windows scripts: CRLF is native. cmd tolerates LF, but goto/labels can break.
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# Shell scripts: must stay LF. CRLF breaks the shebang and trails \r into args.
+*.sh   text eol=lf
+
+# Doc and diagram sources: LF everywhere so builds are byte-identical per platform.
+*.typ  text eol=lf
+*.puml text eol=lf
+*.svg  text eol=lf
+
+# Build outputs and binaries: never convert, never diff as text.
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.dll  binary
+*.exe  binary
